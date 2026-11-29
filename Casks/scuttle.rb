@@ -1,6 +1,6 @@
 cask "scuttle" do
-  version "0.11"
-  sha256 "65dedd5f91838e85db0182ad029135d00661fa4dc239a085dd61b1463cb6acae"
+  version "0.12"
+  sha256 "651820724ed78ef8676d9477662fa43b4178911fa916042f4b1a061f8decd403"
 
   url "https://github.com/ahacop/scuttle/releases/download/v#{version}/scuttle.app.zip"
   name "scuttle"
