@@ -1,6 +1,6 @@
 cask "scuttle" do
-  version "0.13"
-  sha256 "c50aad63a9b1611c81f010609918e4c183a316f283e29c674fddd6d5d1882dfc"
+  version "0.14"
+  sha256 "14f46ce48554fd1e7cc4a1b887f4c514806ca8ba9cd6dfba516f437010f0ac0c"
 
   url "https://github.com/ahacop/scuttle/releases/download/v#{version}/scuttle.app.zip"
   name "scuttle"
@@ -13,7 +13,8 @@ cask "scuttle" do
   end
 
   auto_updates true
-  depends_on macos: :sequoia
+  depends_on macos: :golden_gate
+  depends_on arch: :arm64
 
   app "scuttle.app"
   binary "#{appdir}/scuttle.app/Contents/MacOS/scuttle"
