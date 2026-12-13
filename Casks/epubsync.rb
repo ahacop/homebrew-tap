@@ -1,6 +1,6 @@
 cask "epubsync" do
-  version "0.1.12"
-  sha256 "8b9629d31a56b7e9ef501a79eaa0b55bb8a4ce69fdd2906918ecc746873adbf9"
+  version "0.1.13"
+  sha256 "9eff3661d74c822018c0ee1e4802fb31d60c67de3b27a99a9741df36615ae666"
 
   url "https://github.com/ahacop/epubsync/releases/download/v#{version}/EpubSync.app.zip"
   name "EpubSync"
